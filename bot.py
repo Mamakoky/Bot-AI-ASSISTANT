@@ -5,7 +5,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, CommandHandler, filters, ContextTypes
 
 TELEGRAM_TOKEN = os.environ["TELEGRAM_TOKEN"]
-client = genai.Client(api_key="8503509151:AAHP07LSP5q3DXJiX2KlwaILHF5bE13AMuc"
+client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 
 histories = {}
 
